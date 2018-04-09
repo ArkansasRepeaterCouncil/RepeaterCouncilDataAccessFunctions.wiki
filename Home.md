@@ -2,8 +2,11 @@
 |-----------------------------|---------------------|
 | spCreateNewUser             | CreateNewUser       |
 | spListPublicRepeaters       | ListPublicRepeaters |
-| spListRepeatersNearPoint    | |
+| spListRepeatersNearPoint    |                     |
 | spLogin                     | DoLogin             |
-| spProposedCoordination      | |
-| spProposedCoordinationMiles | |
-| spSetPassword               | |
+| spProposedCoordination      |                     |
+| spProposedCoordinationMiles |                     |
+| spSetPassword               |                     |
+|                             |                     |
+| sp_MetersToMiles            | *none               |
+| sp_MilesToMeters            | *none               |
